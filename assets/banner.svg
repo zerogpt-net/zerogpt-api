@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">ZEROGPT.NET AI Detection API</title>
+  <desc id="d">One REST endpoint: send text, get an AI or Human verdict.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1130" cy="20" r="170" fill="#fff" opacity=".06"/>
+  <circle cx="60" cy="330" r="150" fill="#fff" opacity=".06"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#fff">
+    <text x="64" y="106" font-size="30" font-weight="700" letter-spacing="3" opacity=".9">ZEROGPT.NET</text>
+    <text x="64" y="176" font-size="62" font-weight="800">AI Detection API</text>
+    <text x="64" y="226" font-size="27" opacity=".92">Send text. Get an AI or Human verdict.</text>
+    <text x="64" y="266" font-size="24" opacity=".8">API plans from $9.89/month</text>
+  </g>
+  <g transform="translate(704 58)">
+    <rect width="432" height="204" rx="16" fill="#0f172a" opacity=".88"/>
+    <circle cx="26" cy="26" r="6" fill="#f87171"/><circle cx="46" cy="26" r="6" fill="#fbbf24"/><circle cx="66" cy="26" r="6" fill="#34d399"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#e2e8f0">
+      <text x="26" y="72"><tspan fill="#34d399">POST</tspan> /api/v1/text/detect</text>
+      <text x="26" y="108">{</text>
+      <text x="48" y="134"><tspan fill="#93c5fd">"verdict"</tspan>: <tspan fill="#fcd34d">"Human"</tspan>,</text>
+      <text x="48" y="160"><tspan fill="#93c5fd">"tier"</tspan>: <tspan fill="#fcd34d">"strong"</tspan></text>
+      <text x="26" y="184">}</text>
+    </g>
+  </g>
+</svg>
